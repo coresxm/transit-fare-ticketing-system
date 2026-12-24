@@ -31,28 +31,28 @@ flowchart TD
 Main Menu:
 
 <img width="472" height="199" alt="Screenshot 2026-12-24 at 06 51 40" src="https://github.com/user-attachments/assets/7e84186b-071b-4518-9ca7-ab3f64d94450" />
-
-
+  
+   
 Ticket Buying Experience (Code Data Handling):
 
 <img width="470" height="464" alt="Screenshot 2026-12-24 at 06 52 49" src="https://github.com/user-attachments/assets/e1932d71-6014-47b8-9827-9f7d89646e90" />
 
 <img width="472" height="314" alt="Screenshot 2026-12-24 at 06 53 57" src="https://github.com/user-attachments/assets/9d52be01-05a7-4db5-9b53-05678274869a" />
-
-
+  
+  
 Admin Access (Data Changing & private access ability with Password Security):
 
 <img width="478" height="235" alt="Screenshot 2026-12-24 at 06 56 37" src="https://github.com/user-attachments/assets/1ec9b6c0-cc9c-4794-819d-492bbc440981" />
-
-
+  
+  
 Automated Receipt Generation (Save to source file & generate txt file):
 
 <img width="181" height="116" alt="Screenshot 2026-12-24 at 06 54 16" src="https://github.com/user-attachments/assets/4dccc771-f3ca-483f-8016-4e3fbbd9ba4b" />
 
 <img width="608" height="207" alt="Screenshot 2026-12-24 at 06 57 26" src="https://github.com/user-attachments/assets/ccdb1c50-7aab-4d73-bf9a-174fa4e5fdff" />
-
-
-
+  
+  
+  
 ## Tech Stack
 - **Language:** Python
 - **Concepts:** Object-Oriented Programming, Modular CLI Architecture, File Persistence, Reporting Logic
